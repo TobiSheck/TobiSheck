@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Tobi 👋
 
-<!--
-**TobiSheck/TobiSheck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & Product Builder focused on **hyperlocal campus commerce**, **peer-to-peer marketplaces**, and **last-mile student logistics** across African tertiary institutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Active Ventures
+- **[KAMPUS KART](https://github.com/TobiSheck/kampuskart)** — *"Your campus. Your cart."*  
+  A student-centric marketplace built to fix the gaps in Glovo and Temu for university ecosystems. Features instant campus discovery, verified student vendors, dispatch rider routing (partnered with Valer Logistics), escrow payments, and operator settlement tools.
+
+---
+
+### 🛠️ What I Build Consistently
+- **Hyperlocal Marketplaces:** Multi-vendor platforms with role-based buyer, seller, and operator controls.
+- **Logistics & Escrow Flows:** Low-trust settlement infrastructure (prepaid held funds, automated rider dispatch, daily seller settlement).
+- **Mobile-First Progressive Web Apps:** Fast, resilient consumer interfaces tailored for university students and local merchants.
+
+---
+
+### 💻 Stack & Architecture
+- **Frontend & App:** TanStack Start, React 19, TypeScript, Tailwind CSS, PWA
+- **Backend & Data:** PostgreSQL, Server Functions, Escrow & Role-Based Access Control
+- **Operations:** Manual verification workflows, campus waitlist engines, dispatch coordination
+
+---
+
+### 📬 Connect
+- **GitHub:** [@TobiSheck](https://github.com/TobiSheck)
+- **Collaborations:** Open to campus vendor partnerships, campus leads, and dispatch fleet integrations.
